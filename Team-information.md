@@ -1,2 +1,0 @@
-# Engineering Exploration# 
-## Engineering Exploration# ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimg.muji.net%2Fimg%2Fitem%2F4547315915224_1260.jpg&tbnid=HSof9b-1ytx2tM&vet=12ahUKEwi-_-Cekqb-AhW_1HMBHXQSBX4QMygCegUIARDrAQ..i&imgrefurl=https%3A%2F%2Fwww.muji.com%2Fin%2Fproducts%2Fcmdty%2Fdetail%2F4547315915224&docid=8jjYonao9XqoSM&w=1024&h=1024&q=clock&ved=2ahUKEwi-_-Cekqb-AhW_1HMBHXQSBX4QMygCegUIARDrAQ)
