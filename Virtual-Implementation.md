@@ -15,4 +15,6 @@
 |Motor|Stepper|
 # Flowchart
 # Circuit diagram
+![image](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/23eeddaf-a04a-47a3-8d28-8e073167afa0)
+
 # Assembly
