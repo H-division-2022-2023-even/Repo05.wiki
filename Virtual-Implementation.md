@@ -5,14 +5,14 @@
 ![Screenshot 2023-06-05 133335](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/52574550-143a-490f-8855-6a0366a686a0)
 ![Screenshot 2023-06-05 133421](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/ac0579cf-69db-4fb3-bf71-6570fd3816c9)
 ![Screenshot 2023-06-05 133444](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/1073d1d4-a887-4eec-8bca-71b886ea6c27)
-## Clock:
+## Clock face:
 ![image](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/3c19ddf8-052e-4eb2-b4f0-e0f52907fd66)
-
-
-
-
+## Gears:
 
 # Motor and Adapter sizing
+|Adapter|12 V|
+|-------|----|
+|Motor|Stepper|
 # Flowchart
 # Circuit diagram
 # Assembly
