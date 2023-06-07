@@ -17,7 +17,8 @@
 ![WhatsApp Image 2023-06-05 at 14 31 40](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/a080ddbf-6b80-472f-8543-dbe7b5f4bcdf)
 
 # Circuit diagram
-![image](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/23eeddaf-a04a-47a3-8d28-8e073167afa0)
+![image](https://github.com/H-division-2022-2023-even/Repo05/assets/130386944/eb05d54e-c765-496f-ba6e-07b7fb207920)
+
 
 # Assembly
 
