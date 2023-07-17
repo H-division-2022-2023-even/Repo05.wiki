@@ -1,0 +1,7 @@
+|Materials|Length|Width|Thickness|Volume|Weight|Quantity|Total volume|Total weight|Unit Embodied Energy|Total Embodied Energy|
+|---------|------------|---------|------|------|--------|------------|------------|--------------------|---------------------|
+|-|m|m|m|m^3|kg|-|m^3|kg|MJ/kg|MJ|
+|Acryclic sheet|0.15|0.15|0.005|0.0001|1.12|2|-|2.24|117|262.08|
+|Foam sheet|0.6|0.6|0.008|0.00288|0.67|2|-|1.34|85|113.9|
+|L Clamp|-|-|-|-|0.015|20|-|0.3|153|45.9|
+|Nut & Bolt|-|-|-|-|0.018|40|-|0.72|153|110.16|
