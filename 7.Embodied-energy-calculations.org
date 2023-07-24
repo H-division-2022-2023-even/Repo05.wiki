@@ -7,6 +7,6 @@
 |Nut & Bolt|-|-|-|-|0.018|40|-
 |0.72|153|110.16|
 
-#Alternate materials of less embodied energy
+Alternate materials of less embodied energy
  Glass, cork and softwood can be used as they have less embodied energies. 
 
