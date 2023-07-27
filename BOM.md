@@ -9,9 +9,9 @@ SL.No |Part name| Material used| Specification of the part| Quantity required|
 |7|Jumper Wire|-|F-F|20|
 |8|Motor driver|-|Relay double channel|1|
 |9|Shaft|Nylon rod|12mm*10cm|1|
-|10|-|Foam board|8mm,2ft*2ft|1|
-|11|-|L clamp|1 inch|20|
-|12|-|Nut and Bolts|5mm,20mm|40|
-|13|-|Fevi quick|-|2|
-|14|-|L clamp|1/2 inch|2|
-|15|-|Hinge|4mm|4|
+|10|Box|Foam board|8mm,2ft*2ft|1|
+|11|Box|L clamp|1 inch|20|
+|12|Box|Nut and Bolts|5mm,20mm|40|
+|13|Box|Fevi quick|-|2|
+|14|Box|L clamp|1/2 inch|2|
+|15|Box|Hinge|4mm|4|
