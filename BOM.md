@@ -5,6 +5,13 @@ SL.No |Part name| Material used| Specification of the part| Quantity required|
 |3|RTC Module|-|DS1307|1|
 |4|Microcontroller|-|Aurdino Mega|1|
 |5|Jumper Wire|-|M-M|20|
-|6|Jumper Wire|-|F-F|20|
-|7|Motor driver|-|Relay double channel|1|
-|8|Shaft|-|Nylon rod|12mm*10cm|1|
+|6|Servo motor|-|SG 90|1|
+|7|Jumper Wire|-|F-F|20|
+|8|Motor driver|-|Relay double channel|1|
+|9|Shaft|Nylon rod|12mm*10cm|1|
+|10|-|Foam board|8mm,2ft*2ft|1|
+|11|-|L clamp|1 inch|20|
+|12|-|Nut and Bolts|5mm,20mm|40|
+|13|-|Fevi quick|-|2|
+|14|-|L clamp|1/2 inch|2|
+|15|-|Hinge|4mm|4|
