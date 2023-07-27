@@ -12,6 +12,8 @@ SL.No |Part name| Material used| Specification of the part| Quantity required|
 |10|Box|Foam board|8mm,2ft*2ft|1|
 |11|Box|L clamp|1 inch|20|
 |12|Box|Nut and Bolts|5mm,20mm|40|
+|13|Box|Nut and Bolt|4mm,15mm|8|
 |13|Box|Fevi quick|-|2|
 |14|Box|L clamp|1/2 inch|2|
 |15|Box|Hinge|4mm|4|
+|16|Hands|Acrylic sheet|3mm|1|
