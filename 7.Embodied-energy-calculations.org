@@ -4,9 +4,12 @@
 |Acryclic sheet|0.15|0.15|0.005|0.0001|1.12|2|-|2.24|117|262.08|
 |Foam sheet|0.6|0.6|0.008|0.00288|0.67|2|-|1.34|85|113.9|
 |L Clamp|-|-|-|-|0.015|20|-|0.3|153|45.9|
-|Nut & Bolt|-|-|-|-|0.018|40|-
-|0.72|153|110.16|
+|Nut & Bolt|-|-|-|-|0.018|40|-|0.72|153|110.16|
 
 Alternate materials of less embodied energy such as
  glass, cork and softwood can be used. 
-
+|Material|Total weight|Unit embodied energy|Total embodied energy|
+|---------|------------|---------|------|
+|Softwood|1.34|20|26.4|
+|Glass|2.24|28.5|63.84|
+A material called cork can also be used for this as it's embodied energy is nearly equal to zero. But we were unable to use it due to it's high price.
